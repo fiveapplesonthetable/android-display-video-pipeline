@@ -14,6 +14,11 @@ Written for two readers at once:
 * **Know the Perfetto code already?** Skip the primers; the **⚙️ For Perfetto
   devs** asides and the snippets are the substance.
 
+> 📎 **Companion doc:** for a code-level, line-by-line walkthrough of the **UI
+> plugin** — Mithril & WebCodecs taught from zero, every snippet explained,
+> the algorithms derived, and a reviewer's guide (incl. known bugs) — see
+> [**ui-deep-dive.md**](ui-deep-dive.md).
+
 The pipeline has four stages, ordered the way a byte flows. The single end-to-end
 diagram is in §5 — refer back to it.
 
